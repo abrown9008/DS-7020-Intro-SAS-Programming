@@ -1,0 +1,7 @@
+# Private instructor files: never publish these
+Claude outputs/
+*Instructor_Key*
+*Teaching_Notes*
+
+# GitHub token file
+creds.sas
