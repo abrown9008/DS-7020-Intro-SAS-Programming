@@ -34,7 +34,8 @@ All semester you will work with one real data source: every player, in every gam
 |---|---|---|
 | 0 | Getting started | [getting-started.sas](week-00-getting-started/getting-started.sas) |
 | 1 | How SAS thinks: steps, the log and libraries | [week-01-lesson.sas](week-01-sas-basics/week-01-lesson.sas) |
-| 2 | _Coming soon_ | |
+| 2 | Bringing in your own data | [week-02-lesson.sas](week-02-importing-data/week-02-lesson.sas) |
+| 3 | _Coming soon_ | |
 
 ## Homework
 

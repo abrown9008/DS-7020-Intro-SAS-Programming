@@ -45,4 +45,6 @@ Three files that describe the same season. They are meant to be joined. **They c
 
 ## Source and license
 
+This applies to every NBA file in this repo, including the ones in the weekly folders.
+
 Data come from [SportsDataverse hoopR-nba-data](https://github.com/sportsdataverse/hoopR-nba-data) (originally ESPN), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes for this course: columns were selected, renamed and sorted; the three file formats were created; conference and division were added; and wins and losses were calculated from the game results.
