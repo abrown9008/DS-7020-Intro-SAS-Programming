@@ -38,7 +38,7 @@ All semester you will work with one real data source: every player, in every gam
 
 ## Homework
 
-Submit your `.sas` file and PDF in D2L. Don't upload homework to your fork, because forks of this repo are public.
+Submit your `.sas` file and PDF in D2L. See [how homework is graded](homework/rubric.md). Don't upload homework to your fork, because forks of this repo are public.
 
 | Homework | Topic | Due | Program |
 |---|---|---|---|
