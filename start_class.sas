@@ -1,7 +1,8 @@
 /* ============================================================
    DS 7020 | START CLASS
    Run this at the start of every class. The first time, it clones
-   YOUR FORK of the course repo. After that, it pulls updates.
+   YOUR FORK of the course repo. After that, it pulls updates I may
+   send.
 
    Before class: on GitHub, open your fork and click "Sync fork".
    Save your copy in Files (Home) as start_class.sas
